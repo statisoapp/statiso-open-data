@@ -1,0 +1,44 @@
+{
+  "name": "statiso-open-data",
+  "title": "Statiso Open Community Polls & Psychometric Aggregates",
+  "description": "Anonymized aggregated percentage distributions from public polls and open-domain personality assessments on Statiso (https://statiso.io). Zero PII.",
+  "version": "2027.01.0",
+  "homepage": "https://statiso.io/open-data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "open-data",
+    "psychometrics",
+    "polls",
+    "surveys",
+    "big-five",
+    "hexaco",
+    "via-is",
+    "public-opinion"
+  ],
+  "resources": [
+    {
+      "name": "survey_catalog",
+      "path": "snapshots/2027-01/survey_catalog.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "outcome_distributions",
+      "path": "snapshots/2027-01/outcome_distributions.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "public_aggregates",
+      "path": "snapshots/2027-01/public_aggregates.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

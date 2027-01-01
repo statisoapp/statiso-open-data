@@ -1,0 +1,1132 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "source": "https://statiso.io",
+  "privacy_notice": "Aggregated public percentages only. Contains zero PII, zero user IDs, zero session IDs, and bucketed sample sizes.",
+  "surveys": [
+    {
+      "slug": "harry-potter-books-vs-movies-quiz",
+      "title": "Harry Potter Quiz: Books vs Movies (10 Fan Questions)",
+      "category": "entertainment",
+      "type": "quiz",
+      "subtype": "trivia",
+      "questions": 10,
+      "responses_bucket": "100+",
+      "url": "https://statiso.io/share/harry-potter-books-vs-movies-quiz",
+      "stats_url": "https://statiso.io/q/harry-potter-books-vs-movies-quiz/stats",
+      "distribution": []
+    },
+    {
+      "slug": "mexico-que-estado-de-mexico-eres",
+      "title": "¿Qué estado de México refleja tu alma?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "100+",
+      "url": "https://statiso.io/share/mexico-que-estado-de-mexico-eres",
+      "stats_url": "https://statiso.io/q/mexico-que-estado-de-mexico-eres/stats",
+      "distribution": [
+        {
+          "key": "el_chilango",
+          "label": "El Chilango de Corazón",
+          "percentage": 29.9
+        },
+        {
+          "key": "el_tapatio",
+          "label": "El Tapatío Orgulloso",
+          "percentage": 29.9
+        },
+        {
+          "key": "el_oaxaqueno",
+          "label": "El Oaxaqueño Mágico",
+          "percentage": 22.1
+        },
+        {
+          "key": "el_regiomontano",
+          "label": "El Regiomontano Auténtico",
+          "percentage": 9.7
+        },
+        {
+          "key": "el_yucateco",
+          "label": "El Yucateco Tranquilo",
+          "percentage": 6.5
+        },
+        {
+          "key": "el_jarocho",
+          "label": "El Jarocho de Veracruz",
+          "percentage": 1.9
+        }
+      ]
+    },
+    {
+      "slug": "atheism-agnosticism-belief",
+      "title": "Atheist, Agnostic, or Believer?",
+      "category": "religion-philosophy",
+      "type": "poll",
+      "subtype": null,
+      "questions": 1,
+      "responses_bucket": "100+",
+      "url": "https://statiso.io/share/atheism-agnosticism-belief",
+      "stats_url": "https://statiso.io/q/atheism-agnosticism-belief/stats",
+      "distribution": [
+        {
+          "label": "Atheist",
+          "percentage": 35.3
+        },
+        {
+          "label": "Agnostic",
+          "percentage": 35.3
+        },
+        {
+          "label": "Believer",
+          "percentage": 20.6
+        },
+        {
+          "label": "Something else",
+          "percentage": 4.4
+        },
+        {
+          "label": "Prefer not to say",
+          "percentage": 4.4
+        }
+      ]
+    },
+    {
+      "slug": "hogwarts-house-sorting-quiz",
+      "title": "Which Hogwarts House Are You? Free Sorting Hat Quiz",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "100+",
+      "url": "https://statiso.io/share/hogwarts-house-sorting-quiz",
+      "stats_url": "https://statiso.io/q/hogwarts-house-sorting-quiz/stats",
+      "distribution": [
+        {
+          "key": "ravenclaw_sage",
+          "label": "The Ravenclaw Sage",
+          "percentage": 28.5
+        },
+        {
+          "key": "slytherin_schemer",
+          "label": "The Slytherin Schemer",
+          "percentage": 26.5
+        },
+        {
+          "key": "gryffindor_hero",
+          "label": "The Gryffindor Hero",
+          "percentage": 24.5
+        },
+        {
+          "key": "hufflepuff_loyalist",
+          "label": "The Hufflepuff Loyalist",
+          "percentage": 20.5
+        }
+      ]
+    },
+    {
+      "slug": "poland-jak-dobrze-znasz-polske",
+      "title": "Quiz Wiedzy o Polsce",
+      "category": "trivia",
+      "type": "quiz",
+      "subtype": "trivia",
+      "questions": 11,
+      "responses_bucket": "100+",
+      "url": "https://statiso.io/share/poland-jak-dobrze-znasz-polske",
+      "stats_url": "https://statiso.io/q/poland-jak-dobrze-znasz-polske/stats",
+      "distribution": []
+    },
+    {
+      "slug": "via-is",
+      "title": "VIA Character Strengths Survey",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 72,
+      "responses_bucket": "100+",
+      "url": "https://statiso.io/share/via-is",
+      "stats_url": "https://statiso.io/q/via-is/stats",
+      "distribution": [
+        {
+          "key": "humor",
+          "label": "Humor",
+          "percentage": 18.4
+        },
+        {
+          "key": "love",
+          "label": "Love",
+          "percentage": 17.6
+        },
+        {
+          "key": "curiosity",
+          "label": "Curiosity",
+          "percentage": 16.2
+        },
+        {
+          "key": "love_of_learning",
+          "label": "Love of Learning",
+          "percentage": 9.6
+        },
+        {
+          "key": "perseverance",
+          "label": "Perseverance",
+          "percentage": 5.1
+        },
+        {
+          "key": "judgment",
+          "label": "Judgment",
+          "percentage": 4.4
+        },
+        {
+          "key": "perspective",
+          "label": "Perspective",
+          "percentage": 3.7
+        },
+        {
+          "key": "honesty",
+          "label": "Honesty",
+          "percentage": 3.7
+        },
+        {
+          "key": "creativity",
+          "label": "Creativity",
+          "percentage": 2.9
+        },
+        {
+          "key": "appreciation_beauty",
+          "label": "Appreciation of Beauty",
+          "percentage": 2.9
+        },
+        {
+          "key": "bravery",
+          "label": "Bravery",
+          "percentage": 2.2
+        },
+        {
+          "key": "kindness",
+          "label": "Kindness",
+          "percentage": 2.2
+        },
+        {
+          "key": "fairness",
+          "label": "Fairness",
+          "percentage": 2.2
+        },
+        {
+          "key": "prudence",
+          "label": "Prudence",
+          "percentage": 2.2
+        },
+        {
+          "key": "social_intelligence",
+          "label": "Social Intelligence",
+          "percentage": 1.5
+        },
+        {
+          "key": "gratitude",
+          "label": "Gratitude",
+          "percentage": 1.5
+        },
+        {
+          "key": "zest",
+          "label": "Zest",
+          "percentage": 0.7
+        },
+        {
+          "key": "leadership",
+          "label": "Leadership",
+          "percentage": 0.7
+        },
+        {
+          "key": "forgiveness",
+          "label": "Forgiveness",
+          "percentage": 0.7
+        },
+        {
+          "key": "humility",
+          "label": "Humility",
+          "percentage": 0.7
+        },
+        {
+          "key": "self_regulation",
+          "label": "Self-Regulation",
+          "percentage": 0.7
+        }
+      ]
+    },
+    {
+      "slug": "italy-quale-squadra-di-serie-a-sei",
+      "title": "Quale squadra di Serie A ti rappresenta?",
+      "category": "sports",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 7,
+      "responses_bucket": "100+",
+      "url": "https://statiso.io/share/italy-quale-squadra-di-serie-a-sei",
+      "stats_url": "https://statiso.io/q/italy-quale-squadra-di-serie-a-sei/stats",
+      "distribution": [
+        {
+          "key": "il_tifoso_doc",
+          "label": "Il Tifoso Doc Irriducibile",
+          "percentage": 51.2
+        },
+        {
+          "key": "il_trequartista",
+          "label": "Il Trequartista Esteta",
+          "percentage": 23.6
+        },
+        {
+          "key": "il_bomber",
+          "label": "Il Bomber di Quartiere",
+          "percentage": 10.6
+        },
+        {
+          "key": "il_mister",
+          "label": "Il Mister in Panchina",
+          "percentage": 9.8
+        },
+        {
+          "key": "il_presidente",
+          "label": "Il Presidente Imprenditore",
+          "percentage": 4.9
+        }
+      ]
+    },
+    {
+      "slug": "tolerance-for-ambiguity-test",
+      "title": "Tolerance for Ambiguity Test",
+      "category": "psychology",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 10,
+      "responses_bucket": "80+",
+      "url": "https://statiso.io/share/tolerance-for-ambiguity-test",
+      "stats_url": "https://statiso.io/q/tolerance-for-ambiguity-test/stats",
+      "distribution": [
+        {
+          "key": "low_tolerance",
+          "label": "Low Tolerance for Ambiguity",
+          "percentage": 75.9
+        },
+        {
+          "key": "high_tolerance",
+          "label": "High Tolerance for Ambiguity",
+          "percentage": 24.1
+        }
+      ]
+    },
+    {
+      "slug": "usa-regional-which-us-state-are-you",
+      "title": "Which US State Matches Your Vibe?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "80+",
+      "url": "https://statiso.io/share/usa-regional-which-us-state-are-you",
+      "stats_url": "https://statiso.io/q/usa-regional-which-us-state-are-you/stats",
+      "distribution": [
+        {
+          "key": "california_dreamer",
+          "label": "The California Dreamer",
+          "percentage": 30.9
+        },
+        {
+          "key": "new_york_hustler",
+          "label": "The New York Hustler",
+          "percentage": 27.2
+        },
+        {
+          "key": "florida_sunseeker",
+          "label": "The Florida Sunseeker",
+          "percentage": 16.0
+        },
+        {
+          "key": "texas_maverick",
+          "label": "The Texas Maverick",
+          "percentage": 14.8
+        },
+        {
+          "key": "colorado_adventurer",
+          "label": "The Colorado Adventurer",
+          "percentage": 11.1
+        }
+      ]
+    },
+    {
+      "slug": "book-sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes Trivia",
+      "category": "books",
+      "type": "quiz",
+      "subtype": "trivia",
+      "questions": 11,
+      "responses_bucket": "80+",
+      "url": "https://statiso.io/share/book-sherlock-holmes",
+      "stats_url": "https://statiso.io/q/book-sherlock-holmes/stats",
+      "distribution": []
+    },
+    {
+      "slug": "innovation-mindset-assessment",
+      "title": "Innovation Mindset Assessment",
+      "category": "psychology",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 10,
+      "responses_bucket": "40+",
+      "url": "https://statiso.io/share/innovation-mindset-assessment",
+      "stats_url": "https://statiso.io/q/innovation-mindset-assessment/stats",
+      "distribution": [
+        {
+          "key": "adaptability",
+          "label": "Adaptability",
+          "percentage": 78.0
+        },
+        {
+          "key": "creative_thinking",
+          "label": "Creative Thinking",
+          "percentage": 12.2
+        },
+        {
+          "key": "proactiveness",
+          "label": "Proactiveness",
+          "percentage": 9.8
+        }
+      ]
+    },
+    {
+      "slug": "italy-quale-pasta-sei",
+      "title": "Che tipo di pasta sei veramente?",
+      "category": "food",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 7,
+      "responses_bucket": "50+",
+      "url": "https://statiso.io/share/italy-quale-pasta-sei",
+      "stats_url": "https://statiso.io/q/italy-quale-pasta-sei/stats",
+      "distribution": [
+        {
+          "key": "penne_all_arrabbiata",
+          "label": "Penne all'Arrabbiata",
+          "percentage": 41.4
+        },
+        {
+          "key": "pesto_alla_genovese",
+          "label": "Trofie al Pesto",
+          "percentage": 27.6
+        },
+        {
+          "key": "lasagne_al_forno",
+          "label": "Lasagna al Forno",
+          "percentage": 20.7
+        },
+        {
+          "key": "spaghetti_alla_carbonara",
+          "label": "Spaghetto alla Carbonara",
+          "percentage": 6.9
+        },
+        {
+          "key": "tortellini_in_brodo",
+          "label": "Tortellino in Brodo",
+          "percentage": 3.4
+        }
+      ]
+    },
+    {
+      "slug": "brazil-qual-time-brasileiro-voce-e",
+      "title": "Qual time brasileiro te representa?",
+      "category": "sports",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 6,
+      "responses_bucket": "50+",
+      "url": "https://statiso.io/share/brazil-qual-time-brasileiro-voce-e",
+      "stats_url": "https://statiso.io/q/brazil-qual-time-brasileiro-voce-e/stats",
+      "distribution": [
+        {
+          "key": "boleiro_de_resenha",
+          "label": "O Boleiro de Resenha",
+          "percentage": 40.7
+        },
+        {
+          "key": "torcedor_raiz",
+          "label": "O Torcedor Raiz",
+          "percentage": 35.6
+        },
+        {
+          "key": "eterno_camisa_10",
+          "label": "O Eterno Camisa 10",
+          "percentage": 16.9
+        },
+        {
+          "key": "professor_pardal",
+          "label": "O Professor Pardal",
+          "percentage": 3.4
+        },
+        {
+          "key": "musico_da_arquibancada",
+          "label": "O Músico da Arquibancada",
+          "percentage": 3.4
+        }
+      ]
+    },
+    {
+      "slug": "intrinsic-vs-extrinsic-motivation",
+      "title": "Intrinsic vs. Extrinsic Motivation Assessment",
+      "category": "psychology",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 10,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/intrinsic-vs-extrinsic-motivation",
+      "stats_url": "https://statiso.io/q/intrinsic-vs-extrinsic-motivation/stats",
+      "distribution": [
+        {
+          "key": "balanced_motivation",
+          "label": "Balanced Motivation",
+          "percentage": 51.4
+        },
+        {
+          "key": "intrinsic_motivation",
+          "label": "Primarily Intrinsically Motivated",
+          "percentage": 37.1
+        },
+        {
+          "key": "extrinsic_motivation",
+          "label": "Primarily Extrinsically Motivated",
+          "percentage": 11.4
+        }
+      ]
+    },
+    {
+      "slug": "bis-bas",
+      "title": "BIS/BAS Scales",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 24,
+      "responses_bucket": "40+",
+      "url": "https://statiso.io/share/bis-bas",
+      "stats_url": "https://statiso.io/q/bis-bas/stats",
+      "distribution": [
+        {
+          "key": "bas_reward_responsiveness",
+          "label": "BAS — Reward Responsiveness",
+          "percentage": 52.2
+        },
+        {
+          "key": "bis",
+          "label": "Behavioral Inhibition (BIS)",
+          "percentage": 21.7
+        },
+        {
+          "key": "bas_drive",
+          "label": "BAS — Drive",
+          "percentage": 13.0
+        },
+        {
+          "key": "bas_fun_seeking",
+          "label": "BAS — Fun Seeking",
+          "percentage": 13.0
+        }
+      ]
+    },
+    {
+      "slug": "atheist-agnostic-belief",
+      "title": "Atheist, agnostic, or believer?",
+      "category": "religion-philosophy",
+      "type": "poll",
+      "subtype": null,
+      "questions": 1,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/atheist-agnostic-belief",
+      "stats_url": "https://statiso.io/q/atheist-agnostic-belief/stats",
+      "distribution": [
+        {
+          "label": "Atheist",
+          "percentage": 43.6
+        },
+        {
+          "label": "Agnostic",
+          "percentage": 41.0
+        },
+        {
+          "label": "Believer",
+          "percentage": 7.7
+        },
+        {
+          "label": "Other",
+          "percentage": 7.7
+        }
+      ]
+    },
+    {
+      "slug": "financial-personality-test",
+      "title": "Financial Personality Test",
+      "category": "psychology",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 10,
+      "responses_bucket": "40+",
+      "url": "https://statiso.io/share/financial-personality-test",
+      "stats_url": "https://statiso.io/q/financial-personality-test/stats",
+      "distribution": [
+        {
+          "key": "risk_taker",
+          "label": "The Risk Taker",
+          "percentage": 47.6
+        },
+        {
+          "key": "spender",
+          "label": "The Spender",
+          "percentage": 19.0
+        },
+        {
+          "key": "planner",
+          "label": "The Planner",
+          "percentage": 19.0
+        },
+        {
+          "key": "saver",
+          "label": "The Saver",
+          "percentage": 14.3
+        }
+      ]
+    },
+    {
+      "slug": "ukraine-",
+      "title": "Яке українське місто – твоя душа?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/ukraine-",
+      "stats_url": "https://statiso.io/q/ukraine-/stats",
+      "distribution": [
+        {
+          "key": "chernivetskyi_dendi",
+          "label": "Чернівецький Денді",
+          "percentage": 34.4
+        },
+        {
+          "key": "kyivska_tusovka",
+          "label": "Київська Тусовка",
+          "percentage": 31.2
+        },
+        {
+          "key": "lvivska_kavyarnya",
+          "label": "Львівська Кав'ярня",
+          "percentage": 28.1
+        },
+        {
+          "key": "odeskyi_humoryst",
+          "label": "Одеський Гуморист",
+          "percentage": 6.2
+        }
+      ]
+    },
+    {
+      "slug": "welcher-bayern-munchen-spieler-bist-du",
+      "title": "Welcher Bayern München-Spieler bist du?",
+      "category": "sports",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "40+",
+      "url": "https://statiso.io/share/welcher-bayern-munchen-spieler-bist-du",
+      "stats_url": "https://statiso.io/q/welcher-bayern-munchen-spieler-bist-du/stats",
+      "distribution": [
+        {
+          "key": "der_teamplayer",
+          "label": "Die Vereinslegende",
+          "percentage": 37.5
+        },
+        {
+          "key": "der_individualist",
+          "label": "Der Freigeist",
+          "percentage": 30.0
+        },
+        {
+          "key": "der_publikumsliebling",
+          "label": "Die Rampensau",
+          "percentage": 25.0
+        },
+        {
+          "key": "der_kaempfer",
+          "label": "Der Kämpfertyp",
+          "percentage": 5.0
+        },
+        {
+          "key": "der_stratege",
+          "label": "Der Taktikfuchs",
+          "percentage": 2.5
+        }
+      ]
+    },
+    {
+      "slug": "book-treasure-island",
+      "title": "Treasure Island Trivia",
+      "category": "books",
+      "type": "quiz",
+      "subtype": "trivia",
+      "questions": 12,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/book-treasure-island",
+      "stats_url": "https://statiso.io/q/book-treasure-island/stats",
+      "distribution": []
+    },
+    {
+      "slug": "japan-which-japanese-prefecture-are-you",
+      "title": "Which Japanese Prefecture Matches Your Soul?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "40+",
+      "url": "https://statiso.io/share/japan-which-japanese-prefecture-are-you",
+      "stats_url": "https://statiso.io/q/japan-which-japanese-prefecture-are-you/stats",
+      "distribution": [
+        {
+          "key": "tokyo_trendsetter",
+          "label": "The Tokyo Trendsetter",
+          "percentage": 32.5
+        },
+        {
+          "key": "kyoto_traditionalist",
+          "label": "The Kyoto Traditionalist",
+          "percentage": 25.0
+        },
+        {
+          "key": "hokkaido_adventurer",
+          "label": "The Hokkaido Adventurer",
+          "percentage": 25.0
+        },
+        {
+          "key": "okinawa_beachcomber",
+          "label": "The Okinawa Beachcomber",
+          "percentage": 10.0
+        },
+        {
+          "key": "nara_deer_whisperer",
+          "label": "The Nara Deer Whisperer",
+          "percentage": 7.5
+        }
+      ]
+    },
+    {
+      "slug": "favorite-book-genre-to-read",
+      "title": "What is your favorite book genre?",
+      "category": "books-reading",
+      "type": "poll",
+      "subtype": null,
+      "questions": 1,
+      "responses_bucket": "40+",
+      "url": "https://statiso.io/share/favorite-book-genre-to-read",
+      "stats_url": "https://statiso.io/q/favorite-book-genre-to-read/stats",
+      "distribution": [
+        {
+          "label": "Fantasy",
+          "percentage": 35.0
+        },
+        {
+          "label": "Romance",
+          "percentage": 27.5
+        },
+        {
+          "label": "Mystery",
+          "percentage": 20.0
+        },
+        {
+          "label": "Science Fiction",
+          "percentage": 10.0
+        },
+        {
+          "label": "Thriller",
+          "percentage": 5.0
+        },
+        {
+          "label": "Historical Fiction",
+          "percentage": 2.5
+        }
+      ]
+    },
+    {
+      "slug": "risk-assessment-style",
+      "title": "Risk Assessment Style",
+      "category": "psychology",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 10,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/risk-assessment-style",
+      "stats_url": "https://statiso.io/q/risk-assessment-style/stats",
+      "distribution": [
+        {
+          "key": "risk_seeking",
+          "label": "Risk Seeking",
+          "percentage": 43.6
+        },
+        {
+          "key": "risk_averse",
+          "label": "Risk Averse",
+          "percentage": 41.0
+        },
+        {
+          "key": "risk_neutral",
+          "label": "Risk Neutral",
+          "percentage": 15.4
+        }
+      ]
+    },
+    {
+      "slug": "risky-behavior-tendency",
+      "title": "Risky Behavior Tendency Assessment",
+      "category": "psychology",
+      "type": "quiz",
+      "subtype": null,
+      "questions": 10,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/risky-behavior-tendency",
+      "stats_url": "https://statiso.io/q/risky-behavior-tendency/stats",
+      "distribution": [
+        {
+          "key": "high_risk_taking",
+          "label": "High Risk-Taking Tendency",
+          "percentage": 65.8
+        },
+        {
+          "key": "low_risk_taking",
+          "label": "Low Risk-Taking Tendency",
+          "percentage": 34.2
+        }
+      ]
+    },
+    {
+      "slug": "argentina-cuanto-sabes-de-buenos-aires",
+      "title": "Conocimiento de Buenos Aires: ¿Cuánto Sabes?",
+      "category": "trivia",
+      "type": "quiz",
+      "subtype": "trivia",
+      "questions": 12,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/argentina-cuanto-sabes-de-buenos-aires",
+      "stats_url": "https://statiso.io/q/argentina-cuanto-sabes-de-buenos-aires/stats",
+      "distribution": []
+    },
+    {
+      "slug": "italy-quale-personaggio-di-gomorra-sei",
+      "title": "Quale boss di Gomorra ti somiglia?",
+      "category": "entertainment",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 7,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/italy-quale-personaggio-di-gomorra-sei",
+      "stats_url": "https://statiso.io/q/italy-quale-personaggio-di-gomorra-sei/stats",
+      "distribution": [
+        {
+          "key": "genny_savastano",
+          "label": "Genny Savastano: l'erede",
+          "percentage": 35.5
+        },
+        {
+          "key": "don_pietro_savastano",
+          "label": "Don Pietro: il vecchio leone",
+          "percentage": 19.4
+        },
+        {
+          "key": "conte",
+          "label": "Conte: il calcolatore",
+          "percentage": 16.1
+        },
+        {
+          "key": "patrizia_santore",
+          "label": "Patrizia: la donna di potere",
+          "percentage": 16.1
+        },
+        {
+          "key": "ciro_di_marzio",
+          "label": "Ciro Di Marzio: l'Immortale",
+          "percentage": 12.9
+        }
+      ]
+    },
+    {
+      "slug": "history-the-20th-century",
+      "title": "20th Century History Quiz",
+      "category": "history",
+      "type": "quiz",
+      "subtype": "trivia",
+      "questions": 11,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/history-the-20th-century",
+      "stats_url": "https://statiso.io/q/history-the-20th-century/stats",
+      "distribution": []
+    },
+    {
+      "slug": "harry-potter-books-movies-hbo-series-poll",
+      "title": "Harry Potter Poll: Books, Original Movies, or New HBO Series?",
+      "category": "entertainment",
+      "type": "poll",
+      "subtype": null,
+      "questions": 3,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/harry-potter-books-movies-hbo-series-poll",
+      "stats_url": "https://statiso.io/q/harry-potter-books-movies-hbo-series-poll/stats",
+      "distribution": [
+        {
+          "label": "The original 8 movies",
+          "percentage": 36.4
+        },
+        {
+          "label": "All of them at once (books, movies, and series)",
+          "percentage": 30.3
+        },
+        {
+          "label": "The original 7 books",
+          "percentage": 24.2
+        },
+        {
+          "label": "Makes no difference to me, any version works",
+          "percentage": 6.1
+        },
+        {
+          "label": "The new HBO TV series",
+          "percentage": 3.0
+        }
+      ]
+    },
+    {
+      "slug": "uk-which-uk-city-are-you",
+      "title": "Which UK City Reflects Your Soul?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 6,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/uk-which-uk-city-are-you",
+      "stats_url": "https://statiso.io/q/uk-which-uk-city-are-you/stats",
+      "distribution": [
+        {
+          "key": "london_luminary",
+          "label": "The Cockney Dynamo",
+          "percentage": 38.7
+        },
+        {
+          "key": "liverpool_lad",
+          "label": "The Scouse Charmer",
+          "percentage": 22.6
+        },
+        {
+          "key": "bristol_bohemian",
+          "label": "The West Country Wanderer",
+          "percentage": 16.1
+        },
+        {
+          "key": "edinburgh_enthusiast",
+          "label": "The Highland Heart",
+          "percentage": 16.1
+        },
+        {
+          "key": "manchester_maven",
+          "label": "The Mancunian Mad Lad",
+          "percentage": 6.5
+        }
+      ]
+    },
+    {
+      "slug": "what-would-you-be-in-ussr-ru",
+      "title": "Каким бы ты был в СССР?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 10,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/what-would-you-be-in-ussr-ru",
+      "stats_url": "https://statiso.io/q/what-would-you-be-in-ussr-ru/stats",
+      "distribution": [
+        {
+          "key": "podpolnyy_inakomyslyashchiy",
+          "label": "Подпольный инакомыслящий",
+          "percentage": 62.5
+        },
+        {
+          "key": "udarnik_kommunisticheskogo_truda",
+          "label": "Ударник коммунистического труда",
+          "percentage": 21.9
+        },
+        {
+          "key": "ocherednoy_strateg",
+          "label": "Очередной стратег",
+          "percentage": 9.4
+        },
+        {
+          "key": "intelligent_s_dachey",
+          "label": "Интеллигент с дачей",
+          "percentage": 6.2
+        }
+      ]
+    },
+    {
+      "slug": "china-which-chinese-city-are-you",
+      "title": "Which Chinese City Matches Your Soul?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 7,
+      "responses_bucket": "30+",
+      "url": "https://statiso.io/share/china-which-chinese-city-are-you",
+      "stats_url": "https://statiso.io/q/china-which-chinese-city-are-you/stats",
+      "distribution": [
+        {
+          "key": "sh_the_trendsetter",
+          "label": "Shanghai: The Trendsetter",
+          "percentage": 32.3
+        },
+        {
+          "key": "gz_the_cantonese_foodie",
+          "label": "Guangzhou: The Cantonese Foodie",
+          "percentage": 29.0
+        },
+        {
+          "key": "bj_the_imperial_guard",
+          "label": "Beijing: The Imperial Guard",
+          "percentage": 22.6
+        },
+        {
+          "key": "cd_the_laidback_panda",
+          "label": "Chengdu: The Laidback Panda",
+          "percentage": 12.9
+        },
+        {
+          "key": "xm_the_island_escape",
+          "label": "Xiamen: The Island Escape",
+          "percentage": 3.2
+        }
+      ]
+    },
+    {
+      "slug": "china-which-chinese-dynasty-energy-do-yo",
+      "title": "What's Your Inner Chinese Dynasty?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "20+",
+      "url": "https://statiso.io/share/china-which-chinese-dynasty-energy-do-yo",
+      "stats_url": "https://statiso.io/q/china-which-chinese-dynasty-energy-do-yo/stats",
+      "distribution": [
+        {
+          "key": "song_renzhong",
+          "label": "The Arts Patron",
+          "percentage": 54.5
+        },
+        {
+          "key": "tang_taizong",
+          "label": "The Golden Age Ruler",
+          "percentage": 18.2
+        },
+        {
+          "key": "ming_yongle",
+          "label": "The Treasure Fleet Admiral",
+          "percentage": 18.2
+        },
+        {
+          "key": "qin_shihuang",
+          "label": "The First Emperor",
+          "percentage": 4.5
+        },
+        {
+          "key": "kangxi_emperor",
+          "label": "The Scholar Warrior",
+          "percentage": 4.5
+        }
+      ]
+    },
+    {
+      "slug": "science-smartphones-era",
+      "title": "Smartphone & Mobile Tech History Quiz",
+      "category": "science",
+      "type": "quiz",
+      "subtype": "trivia",
+      "questions": 12,
+      "responses_bucket": "10+",
+      "url": "https://statiso.io/share/science-smartphones-era",
+      "stats_url": "https://statiso.io/q/science-smartphones-era/stats",
+      "distribution": []
+    },
+    {
+      "slug": "spain-que-plato-tipico-espanol-eres",
+      "title": "¿Qué joya de la gastronomía española eres?",
+      "category": "food",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 6,
+      "responses_bucket": "20+",
+      "url": "https://statiso.io/share/spain-que-plato-tipico-espanol-eres",
+      "stats_url": "https://statiso.io/q/spain-que-plato-tipico-espanol-eres/stats",
+      "distribution": [
+        {
+          "key": "paella_valenciana",
+          "label": "Paella Valenciana Auténtica",
+          "percentage": 30.4
+        },
+        {
+          "key": "gazpacho_andaluz",
+          "label": "Gazpacho Andaluz Refrescante",
+          "percentage": 30.4
+        },
+        {
+          "key": "tortilla_de_patatas",
+          "label": "Tortilla de Patatas Casera",
+          "percentage": 21.7
+        },
+        {
+          "key": "pulpo_a_la_gallega",
+          "label": "Pulpo a la Gallega",
+          "percentage": 13.0
+        },
+        {
+          "key": "jamon_iberico",
+          "label": "Jamón Ibérico de Bellota",
+          "percentage": 4.3
+        }
+      ]
+    },
+    {
+      "slug": "what-type-of-driver-are-you",
+      "title": "What type of driver are you?",
+      "category": "personality",
+      "type": "quiz",
+      "subtype": "personality",
+      "questions": 8,
+      "responses_bucket": "20+",
+      "url": "https://statiso.io/share/what-type-of-driver-are-you",
+      "stats_url": "https://statiso.io/q/what-type-of-driver-are-you/stats",
+      "distribution": [
+        {
+          "key": "the_defensive_driver",
+          "label": "The Defensive Driver",
+          "percentage": 43.5
+        },
+        {
+          "key": "the_aggressive_overtaker",
+          "label": "The Aggressive Overtaker",
+          "percentage": 30.4
+        },
+        {
+          "key": "the_sunday_cruiser",
+          "label": "The Sunday Cruiser",
+          "percentage": 17.4
+        },
+        {
+          "key": "the_road_rager",
+          "label": "The Road Rager",
+          "percentage": 8.7
+        }
+      ]
+    }
+  ]
+}
