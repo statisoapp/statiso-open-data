@@ -3,6 +3,7 @@
 Open, anonymized aggregate datasets from public opinion polls, cultural quizzes, and open-domain psychometric assessments hosted on **[Statiso](https://statiso.io)**.
 
 Live interactive dashboards and open-data portal: **[https://statiso.io/open-data](https://statiso.io/open-data)**
+Kaggle Dataset mirror: **[kaggle.com/datasets/statiso/statiso-open-polls-and-psychometric-aggregates](https://www.kaggle.com/datasets/statiso/statiso-open-polls-and-psychometric-aggregates)**
 
 ## What Is Inside
 
